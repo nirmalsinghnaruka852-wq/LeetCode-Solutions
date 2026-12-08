@@ -897,4 +897,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0332-reconstruct-itinerary](https://github.com/nirmalsinghnaruka852-wq/LeetCode-Solutions/tree/main/0332-reconstruct-itinerary/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/nirmalsinghnaruka852-wq/LeetCode-Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Bridge (Graph)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1192-critical-connections-in-a-network](https://github.com/nirmalsinghnaruka852-wq/LeetCode-Solutions/tree/main/1192-critical-connections-in-a-network/) | Hard |
 <!---LeetCode Topics End-->
