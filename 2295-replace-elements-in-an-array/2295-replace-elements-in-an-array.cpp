@@ -1,7 +1,7 @@
 class Solution {
 public:
     vector<int> arrayChange(vector<int>& nums, vector<vector<int>>& operations) {
-        map<int , int >mp ;
+        unordered_map<int , int >mp ;
         for(int index =0 ; index < nums.size() ; index++ ){
             mp[nums[index]] = index ;
         }
