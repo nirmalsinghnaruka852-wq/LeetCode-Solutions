@@ -1,22 +1,22 @@
 class Solution {
 public:
     int findCenter(vector<vector<int>>& edges) {
-        unordered_map<int , vector<int>>mp ;
-        for(auto edge : edges ){
-         if(mp.count(edge[0])) mp[edge[0]].push_back(edge[1]);
-         else mp[edge[0]] = {edge[1]};
-
-         if(mp.count(edge[1])) mp[edge[1]].push_back(edge[0]);
-         else mp[edge[1]] = {edge[0]};
-
+     int comanNode = -1 ;
+     int comanNode1 = -1 ;
+     for(int index = 0 ; index < edges.size() ; index++){
+        int u = edges[index][0];
+        int v = edges[index][1];
+        if(comanNode == -1 ){
+           comanNode = u ;
+           comanNode1 =  v ;
         }
-        
-        for(auto [key , value ] : mp ){
-          // cout << key << "->" ;
-          cout << mp.size() << "-> "<< value.size()-1  << " " ; 
-             if(mp.size()-1  == value.size() ) return key ;
+        else if(comanNode == u || comanNode == v ){
+            comanNode1 = comanNode ;
+        }else{ 
+            comanNode = comanNode1 ;
         }
-        return -1 ; 
+     }
+   return comanNode1 ; 
+
     }
 };
-//  create the adj list and return element which have mp.size() == mp[index].size() 
